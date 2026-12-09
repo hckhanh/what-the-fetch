@@ -18,7 +18,7 @@
         "@vitest/coverage-v8": "5.0.5",
         "arktype": "2.2.9",
         "knip": "5.88.1",
-        "syncpack": "14.3.1",
+        "syncpack": "15.5.0",
         "tsdown": "0.23.1",
         "typescript": "5.9.3",
         "valibot": "1.5.0",
@@ -555,23 +555,23 @@
 
     "strip-json-comments": ["strip-json-comments@5.0.3", "", {}, "sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw=="],
 
-    "syncpack": ["syncpack@14.3.1", "", { "optionalDependencies": { "syncpack-darwin-arm64": "14.3.1", "syncpack-darwin-x64": "14.3.1", "syncpack-linux-arm64": "14.3.1", "syncpack-linux-arm64-musl": "14.3.1", "syncpack-linux-x64": "14.3.1", "syncpack-linux-x64-musl": "14.3.1", "syncpack-windows-arm64": "14.3.1", "syncpack-windows-x64": "14.3.1" }, "bin": { "syncpack": "index.cjs" } }, "sha512-TCqOY6Z7TH5yHV3saI6sHb5XRsZ8m2DaI4FQMonKT7UoCKL2WBiI54PLEFDSv1F2sL1BZA5e1opprf190ohirg=="],
+    "syncpack": ["syncpack@15.5.0", "", { "optionalDependencies": { "syncpack-darwin-arm64": "15.5.0", "syncpack-darwin-x64": "15.5.0", "syncpack-linux-arm64": "15.5.0", "syncpack-linux-arm64-musl": "15.5.0", "syncpack-linux-x64": "15.5.0", "syncpack-linux-x64-musl": "15.5.0", "syncpack-windows-arm64": "15.5.0", "syncpack-windows-x64": "15.5.0" }, "bin": { "syncpack": "index.cjs" } }, "sha512-MY/C9igDaHaPTEgs7vwkSlNO/MwetMcGv7KaEnloxs58gMWTKEhJhtk7YQVS21CWqq/y5SSvwcSo1RDHrn1c3w=="],
 
-    "syncpack-darwin-arm64": ["syncpack-darwin-arm64@14.3.1", "", { "os": "darwin", "cpu": "arm64" }, "sha512-WtHbqXCEDSRzdqTIroYqYSMW/0yQ8dYvpucQ6SKsbVE86K5wjFd37TOIDFM5NLudCYASJpy4FXv7G/HxHAyRLw=="],
+    "syncpack-darwin-arm64": ["syncpack-darwin-arm64@15.5.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-HIOoruMM93lrCxQZaSrpGmWabdGaOzc85/FwzpRl9JgfWlYFiHFTguguJSsLijhyFW44vPOrRddO83TcS7mX8w=="],
 
-    "syncpack-darwin-x64": ["syncpack-darwin-x64@14.3.1", "", { "os": "darwin", "cpu": "x64" }, "sha512-K+Zx1TN67vllDLrouc6YISOhhWm7RxrRE7087ea36T85WNq4JvI+M3UBJoxRjaJ+0v3wBA2YmBzEHzJg8skAww=="],
+    "syncpack-darwin-x64": ["syncpack-darwin-x64@15.5.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-YTfvhrmuCc0jZUVadr42cQ+qez/anYcLZJ5f8g46Tgb+2tsZN9bQG3pgh5yhUeCUTb6kdt8wbckszRI2PneIKQ=="],
 
-    "syncpack-linux-arm64": ["syncpack-linux-arm64@14.3.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-+5fXNoKz2ZqQszplZGp6J9ZKL6JW1hr3BMjEkklYz+jufX9rH/MWY0hcRCfHJSuvcTUrsYo/koqU/UnBiANjGg=="],
+    "syncpack-linux-arm64": ["syncpack-linux-arm64@15.5.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-QTPKIkWSJDhWEMz20qVOJBEB8+sYCa5FQKEH1G+fEr3E93cSiDcD+jUM02cwfj5X6mky7EXdV/UoNyRsl6m7MA=="],
 
-    "syncpack-linux-arm64-musl": ["syncpack-linux-arm64-musl@14.3.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-gZTLgIS0irmZx2HjZqco9YsbYe6sz/5Lce/yKmTBdCaHCpurb+TZA97nu5FxXSAA0HKs3Nzi8CDjNzv+yAQUXw=="],
+    "syncpack-linux-arm64-musl": ["syncpack-linux-arm64-musl@15.5.0", "", { "os": "linux", "cpu": "arm64" }, "sha512-0U5FXV1zpS7l6RgozKlwrQxU3atqzUSNYvjxAsm/qqPfQGRzc1YhwMub6Uf094v4Z67meEl1LXa+6I2k1EzDxA=="],
 
-    "syncpack-linux-x64": ["syncpack-linux-x64@14.3.1", "", { "os": "linux", "cpu": "x64" }, "sha512-v1Y4D0oB2uIx+Npy1eD384adOSKvrjtu3VodjcQ/2aK4rTjVZl3k4eOA5py4I4Qdt6+zC6n+t5KrGuiaiBlbWQ=="],
+    "syncpack-linux-x64": ["syncpack-linux-x64@15.5.0", "", { "os": "linux", "cpu": "x64" }, "sha512-mAT6tTgebjJrOiakzBJgdRNHxTNGwgyopY4BidUzZqe04RXaGEZ9ByS4eWXqIG8+n0dLWYxnebonUbXovZSnkw=="],
 
-    "syncpack-linux-x64-musl": ["syncpack-linux-x64-musl@14.3.1", "", { "os": "linux", "cpu": "x64" }, "sha512-NK+1Qm762bbXDYqAz2+++NlJ9jONX+3Hrulp4XpytFEIGABiy8wIzouBpxZkppf30+1mxt4o8LMtZ8P54/ObNA=="],
+    "syncpack-linux-x64-musl": ["syncpack-linux-x64-musl@15.5.0", "", { "os": "linux", "cpu": "x64" }, "sha512-Y/RfutD8asb5muHNzHzkYtZopDgU9iRplPb0fItu+7Ut+MG2JZmgGb4I1+EOQ9ckziFlMwY7DTVObACt4nzOIg=="],
 
-    "syncpack-windows-arm64": ["syncpack-windows-arm64@14.3.1", "", { "os": "win32", "cpu": "arm64" }, "sha512-xf+i8B5dDc3AIG8ZFF215gLQF0PKXQC6I8skmEfGy36oFh3VTAJKBjgEg6P8R3FC9/kRzkWFcDZmNLkbKN6YmA=="],
+    "syncpack-windows-arm64": ["syncpack-windows-arm64@15.5.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-HO6rhJJ47l2IoyF7QGsQxyfJciEGZ2pSRaKDp8VkwsTBF8Io+c4CkeUBTd4MaOuKee3dlWVtad4xjjZHQ6hkdw=="],
 
-    "syncpack-windows-x64": ["syncpack-windows-x64@14.3.1", "", { "os": "win32", "cpu": "x64" }, "sha512-gjbWwc05RcekcrLHOi5gq0JKvhoIMNqbUnAvPZLu46/+HrYuuJiUqruoj6y/GbCuvoQ880E820GF1pQFW9xNXA=="],
+    "syncpack-windows-x64": ["syncpack-windows-x64@15.5.0", "", { "os": "win32", "cpu": "x64" }, "sha512-2nKy7ZSlz57YlgWCyMeQj1I7/gVRTog1np8Pc1YoRPYS7zl4JKdhdzRSXezqVpga0nY//s+5SUdVa8EwPmfcBg=="],
 
     "term-size": ["term-size@2.2.1", "", {}, "sha512-wK0Ri4fOGjv/XPy8SBHZChl8CM7uMc5VML7SqiQ0zG7+J5Vr+RMQDoHa2CNT6KHUnTGIXH34UDMkPzAUyapBZg=="],
 
