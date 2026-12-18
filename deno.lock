@@ -6,18 +6,18 @@
     "npm:@biomejs/biome@2.6.2": "2.6.2",
     "npm:@changesets/cli@2.31.1": "2.31.1_@types+node@25.9.9",
     "npm:@changesets/config@3.1.4": "3.1.4",
-    "npm:@codspeed/vitest-plugin@6.1.0": "6.1.0_vite@8.3.7_vitest@5.0.5__@types+node@25.9.9__@vitest+coverage-v8@5.0.5__vite@8.3.7_@types+node@25.9.9",
+    "npm:@codspeed/vitest-plugin@6.1.0": "6.1.0_vite@8.3.7_vitest@5.0.5_@types+node@25.9.9",
     "npm:@standard-schema/spec@1": "1.1.0",
     "npm:@types/bun@1.4.3": "1.4.3",
     "npm:@types/node@25.9.9": "25.9.9",
     "npm:@vitest/coverage-v8@5.0.5": "5.0.5_vitest@5.0.5_@types+node@25.9.9_vite@8.3.7",
     "npm:arktype@2.2.9": "2.2.9",
     "npm:fast-url@^6.0.2": "6.0.3",
-    "npm:knip@5.88.1": "5.88.1_@types+node@25.9.9_typescript@5.9.3_@emnapi+core@1.11.3_@emnapi+runtime@1.11.3",
+    "npm:knip@5.88.1": "5.88.1_@types+node@25.9.9_typescript@6.0.3",
     "npm:syncpack@14.3.1": "14.3.1",
-    "npm:tsdown@0.23.1": "0.23.1_typescript@5.9.3",
-    "npm:typescript@5.9.3": "5.9.3",
-    "npm:valibot@1.5.0": "1.5.0_typescript@5.9.3",
+    "npm:tsdown@0.23.1": "0.23.1_typescript@6.0.3",
+    "npm:typescript@6.0.3": "6.0.3",
+    "npm:valibot@1.5.0": "1.5.0_typescript@6.0.3",
     "npm:vite@8.3.7": "8.3.7_@types+node@25.9.9",
     "npm:vitest@5.0.5": "5.0.5_@types+node@25.9.9_@vitest+coverage-v8@5.0.5_vite@8.3.7",
     "npm:zod@4.6.7": "4.6.7"
@@ -316,7 +316,7 @@
         "stack-trace"
       ]
     },
-    "@codspeed/vitest-plugin@6.1.0_vite@8.3.7_vitest@5.0.5__@types+node@25.9.9__@vitest+coverage-v8@5.0.5__vite@8.3.7_@types+node@25.9.9": {
+    "@codspeed/vitest-plugin@6.1.0_vite@8.3.7_vitest@5.0.5_@types+node@25.9.9": {
       "integrity": "sha512-jYGZo8RSCIYD0G/+WWeZZUcQtGzz6Xl9gsdaElg9EQr5D99DbtDd2QxJYtA/9DWoWlXSP/EPR2OQR2UeHpYTSQ==",
       "dependencies": [
         "@codspeed/core",
@@ -324,34 +324,15 @@
         "vitest"
       ]
     },
-    "@emnapi/core@1.11.3": {
-      "integrity": "sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==",
-      "dependencies": [
-        "@emnapi/wasi-threads@1.2.3",
-        "tslib"
-      ]
-    },
     "@emnapi/core@2.0.0-beta.2": {
       "integrity": "sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==",
       "dependencies": [
-        "@emnapi/wasi-threads@2.2.0",
-        "tslib"
-      ]
-    },
-    "@emnapi/runtime@1.11.3": {
-      "integrity": "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==",
-      "dependencies": [
+        "@emnapi/wasi-threads",
         "tslib"
       ]
     },
     "@emnapi/runtime@2.0.0-beta.2": {
       "integrity": "sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==",
-      "dependencies": [
-        "tslib"
-      ]
-    },
-    "@emnapi/wasi-threads@1.2.3": {
-      "integrity": "sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==",
       "dependencies": [
         "tslib"
       ]
@@ -409,16 +390,14 @@
     "@napi-rs/wasm-runtime@1.2.6_@emnapi+core@1.11.3_@emnapi+runtime@1.11.3": {
       "integrity": "sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==",
       "dependencies": [
-        "@emnapi/core@1.11.3",
-        "@emnapi/runtime@1.11.3",
         "@tybys/wasm-util"
       ]
     },
     "@napi-rs/wasm-runtime@1.2.6_@emnapi+core@2.0.0-beta.2_@emnapi+runtime@2.0.0-beta.2": {
       "integrity": "sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==",
       "dependencies": [
-        "@emnapi/core@2.0.0-beta.2",
-        "@emnapi/runtime@2.0.0-beta.2",
+        "@emnapi/core",
+        "@emnapi/runtime",
         "@tybys/wasm-util"
       ]
     },
@@ -618,8 +597,8 @@
     "@rolldown/binding-wasm32-wasi@1.2.19": {
       "integrity": "sha512-7EH+skOsl5qpWnK0vzamgJFhOv1cwxQpsxm8tI883K9fur5c27p8q87fzEO6BbBPabA2/+s/zR63/pLc137iOg==",
       "dependencies": [
-        "@emnapi/core@2.0.0-beta.2",
-        "@emnapi/runtime@2.0.0-beta.2",
+        "@emnapi/core",
+        "@emnapi/runtime",
         "@napi-rs/wasm-runtime@1.2.6_@emnapi+core@2.0.0-beta.2_@emnapi+runtime@2.0.0-beta.2"
       ],
       "cpu": ["wasm32"]
@@ -1187,7 +1166,7 @@
         "graceful-fs"
       ]
     },
-    "knip@5.88.1_@types+node@25.9.9_typescript@5.9.3_@emnapi+core@1.11.3_@emnapi+runtime@1.11.3": {
+    "knip@5.88.1_@types+node@25.9.9_typescript@6.0.3": {
       "integrity": "sha512-tpy5o7zu1MjawVkLPuahymVJekYY3kYjvzcoInhIchgePxTlo+api90tBv2KfhAIe5uXh+mez1tAfmbv8/TiZg==",
       "dependencies": [
         "@nodelib/fs.walk",
@@ -1465,7 +1444,7 @@
     "reusify@1.1.0": {
       "integrity": "sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw=="
     },
-    "rolldown-plugin-dts@0.28.8_rolldown@1.2.19_typescript@5.9.3": {
+    "rolldown-plugin-dts@0.28.8_rolldown@1.2.19_typescript@6.0.3": {
       "integrity": "sha512-FVhfqxorCWcc20BVT5eVRfRjzLLl6mgzjcMR4gSBf0K4oQMXT0qoHhhzfXy0L7y83fQy7Ug5ZDNk90xM3/LiCQ==",
       "dependencies": [
         "dts-resolver",
@@ -1652,7 +1631,7 @@
       "integrity": "sha512-L0Orpi8qGpRG//Nd+H90vFB+3iHnue1zSSGmNOOCh1GLJ7rUKVwV2HvijphGQS2UmhUZewS9VgvxYIdgr+fG1A==",
       "bin": true
     },
-    "tsdown@0.23.1_typescript@5.9.3": {
+    "tsdown@0.23.1_typescript@6.0.3": {
       "integrity": "sha512-MSC2WSOts3in95J334/VIS7KPfor3eCSvndJ6KdoVj9Aak9Kh1aNfz9ws5owhdukuTNSXRdfkPEzA/ihpDD6SA==",
       "dependencies": [
         "cac",
@@ -1679,8 +1658,8 @@
     "tslib@2.8.1": {
       "integrity": "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="
     },
-    "typescript@5.9.3": {
-      "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+    "typescript@6.0.3": {
+      "integrity": "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==",
       "bin": true
     },
     "unbash@2.2.0": {
@@ -1699,7 +1678,7 @@
     "universalify@0.1.2": {
       "integrity": "sha512-rBJeI5CXAlmy1pV+617WB9J63U6XcazHHF2f2dbJix4XzpUF0RS3Zbj0FGIOCAva5P/d/GBOYaACQ1w+0azUkg=="
     },
-    "valibot@1.5.0_typescript@5.9.3": {
+    "valibot@1.5.0_typescript@6.0.3": {
       "integrity": "sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ==",
       "dependencies": [
         "typescript"
@@ -1840,7 +1819,7 @@
         "npm:knip@5.88.1",
         "npm:syncpack@14.3.1",
         "npm:tsdown@0.23.1",
-        "npm:typescript@5.9.3",
+        "npm:typescript@6.0.3",
         "npm:valibot@1.5.0",
         "npm:vite@8.3.7",
         "npm:vitest@5.0.5",
